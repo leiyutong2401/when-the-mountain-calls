@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <p class="sub">An ASCII roguelike of gear, gates and the long way back.</p>
+</header>
+<main>
+  <section id="mapwrap">
+    <div id="regionbar"></div>
+    <pre id="map" aria-label="game map"></pre>
+    <div id="log"></div>
+  </section>
+  <aside id="side">
+    <div class="panel" id="quest"></div>
+    <div class="panel" id="vitals"></div>
+    <div class="panel" id="pack"></div>
+    <div class="panel" id="encounter"></div>
+    <div class="panel" id="legend"></div>
+  </aside>
+</main>
+<footer>
+  <span>Move: WASD / arrows &nbsp;·&nbsp; Wait: . &nbsp;·&nbsp; Use item: 1-6 &nbsp;·&nbsp; Drop: Shift+1-6 &nbsp;·&nbsp; New run: R</span>
+  <span class="credit">Art: pure ASCII, drawn in code. No external assets. Original game, no libraries.</span>
+</footer>
+<div id="overlay" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
